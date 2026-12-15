@@ -1,0 +1,71 @@
+{
+  "projeto": "Desafio 03 - Festival Ilha do Som 2026",
+  "origem": "Análise produzida pela equipe de Ciência de Dados; extraída da planilha Desafio_03_Ilha_do_Som_versao_final(1).xlsx, abas Resumo, Análise Final, Relatos e Vendas.",
+  "periodo_dos_dados": "14 e 15/11/2026",
+  "indicadores_gerais": {
+    "total_feedbacks": 49,
+    "relatos_de_problemas": 39,
+    "feedbacks_por_categoria": {
+      "Fila": 14,
+      "Estoque": 12,
+      "Pagamento": 13,
+      "Elogio": 8,
+      "Outro": 2
+    },
+    "total_vendido_reais": 225993.47,
+    "transacoes_recusadas": 339,
+    "horario_com_mais_relatos_de_problema": {
+      "faixa": "20h - 22h",
+      "quantidade": 22
+    },
+    "setor_com_mais_reclamacoes": {
+      "local": "Bar Central",
+      "quantidade": 12
+    }
+  },
+  "ponto_critico": {
+    "local_e_faixa": "Praça de Alimentação, 20h - 22h",
+    "principal_motivo": "Estoque",
+    "relatos_de_problema": 10,
+    "vendas_faixa_anterior_reais": 33803.26,
+    "vendas_faixa_critica_reais": 27538.66,
+    "variacao_vendas_percentual": -18.53
+  },
+  "reclamacoes_por_setor": [
+    {
+      "local": "Bar Central",
+      "fila": 5,
+      "estoque": 4,
+      "pagamento": 3,
+      "total_problemas": 12
+    },
+    {
+      "local": "Bar Lagoa",
+      "fila": 3,
+      "estoque": 1,
+      "pagamento": 3,
+      "total_problemas": 7
+    },
+    {
+      "local": "Bar Palco Principal",
+      "fila": 3,
+      "estoque": 2,
+      "pagamento": 4,
+      "total_problemas": 9
+    },
+    {
+      "local": "Praça de Alimentação",
+      "fila": 3,
+      "estoque": 5,
+      "pagamento": 3,
+      "total_problemas": 11
+    }
+  ],
+  "recomendacoes_da_equipe_de_dados": [
+    "1) Reforçar o estoque da Praça de Alimentação entre 20h e 22h, com previsão de demanda por item, estoque de segurança e reposição rápida de pratos regionais mais procurados.",
+    "2) Redesenhar o fluxo de atendimento nesse horário, separando pedido/pagamento e retirada, abrindo caixas e pontos de retirada extras e direcionando equipe para controlar filas.",
+    "3) Criar contingência de pagamentos (internet/maquininhas e recarga redundantes), monitorar transações recusadas em tempo real e treinar a equipe para alternativas de pagamento."
+  ],
+  "ressalva_metodologica": "A análise identifica coincidência entre relatos e queda nas vendas; não comprova, isoladamente, que esse ponto explique exatamente os 25% de prejuízo informado no enunciado.",
+  "orientacao_para_resumo_executivo": "Basear conclusões somente nos dados apresentados; distinguir associação de causalidade; não atribuir o prejuízo total do festival a uma causa sem evidências."
+}
